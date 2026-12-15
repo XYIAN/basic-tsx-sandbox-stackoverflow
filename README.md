@@ -16,7 +16,6 @@ A scratch React + TypeScript project where I wrote small, self-contained example
 | --- | --- |
 | `arrayQuestions/` | `moveLastItem`: pops the last item from one array and pushes it onto another. |
 | `dashboardExample/` | A small dashboard of clickable month cards that open a detail view. The first line of `index.tsx` is a comment naming the Stack Overflow question it was written for (about opening a new component in React with Material UI). |
-|
 | `drinkMixer/` | `CreateCocktail`: a `react-hook-form` form with a dynamic list of ingredient rows. |
 | `hookForm/` | `CarList`: a `react-hook-form` form where choosing the "Other" option (id 5) reveals a free-text brand input. This is the example mounted by `src/App.tsx`. |
 | `objectSortExample/` | Sorts a list of cities by name and groups them by first letter. |
