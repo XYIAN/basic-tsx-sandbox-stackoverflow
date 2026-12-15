@@ -15,13 +15,14 @@ A scratch React + TypeScript project where I wrote small, self-contained example
 | Folder | What it is |
 | --- | --- |
 | `arrayQuestions/` | `moveLastItem`: pops the last item from one array and pushes it onto another. |
-| `dashboardExample/` | A small dashboard of clickable month cards that open a detail view. Its source comment links the Stack Overflow question it was written for: [How to open a new component in React using Material UI](https://stackoverflow.com/questions/77724502/how-to-open-a-new-component-in-react-using-material-ui/77725166#77725166). |
+| `dashboardExample/` | A small dashboard of clickable month cards that open a detail view. The first line of `index.tsx` is a comment naming the Stack Overflow question it was written for (about opening a new component in React with Material UI). |
+|
 | `drinkMixer/` | `CreateCocktail`: a `react-hook-form` form with a dynamic list of ingredient rows. |
 | `hookForm/` | `CarList`: a `react-hook-form` form where choosing the "Other" option (id 5) reveals a free-text brand input. This is the example mounted by `src/App.tsx`. |
 | `objectSortExample/` | Sorts a list of cities by name and groups them by first letter. |
 | `other/` | `MapExample`: renders a list from an array with `.map()` and keys. |
 
-Only the dashboard example has a Stack Overflow link recorded in this repo; the questions for the others are not noted, so no links are given.
+Only the dashboard example has its Stack Overflow question recorded in this repo (in that source comment); the questions for the others are not noted.
 
 ## Running it (may no longer work)
 
